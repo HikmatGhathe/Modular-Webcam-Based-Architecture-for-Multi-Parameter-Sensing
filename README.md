@@ -11,6 +11,23 @@ in-process pub/sub bus, policy controller, lifecycle manager, adaptation engine,
 metrics export, Tkinter UI). See [`CODE_SOURCE_PROVENANCE.md`](CODE_SOURCE_PROVENANCE.md)
 for the full component → source → status mapping.
 
+## Research context
+
+Developed as a thesis project in the **Information Systems and AI in Marketing**
+research group (Prof. Dr. Mario Nadj), Faculty of Computer Science,
+**University of Duisburg-Essen**. It is featured as a research project on the
+group's *AI in Human Physiology* page:
+
+**https://ai.ris.uni-due.de/research/ai-in-human-physiology/**
+
+> Modular Webcam-Based Architecture for Multi-Parameter Sensing — a
+> webcam-based sensing system able to support the well-being of desk workers.
+> The system simultaneously measures posture, gaze, and blink rate, alongside
+> heart rate via remote photoplethysmography (rPPG). Prolonged desk work and
+> visual strain contribute to musculoskeletal complaints and reduced
+> well-being; the findings demonstrate the potential of webcam-based
+> workstation sensing and serve as a blueprint for future work.
+
 ## Architecture
 
 ```
