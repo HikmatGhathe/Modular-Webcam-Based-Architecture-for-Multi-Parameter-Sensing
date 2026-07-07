@@ -1,0 +1,761 @@
+{
+  "dataset_root": "C:\\Users\\hekma\\Desktop\\dataset\\dataset2111",
+  "config": "strict_gate",
+  "generated_at": "2026-04-02T15:03:37+00:00",
+  "protocol": {
+    "window_sec": 6.0,
+    "update_sec": 1.0,
+    "pos_segment_sec": 1.6,
+    "detrend_lambda": 100.0,
+    "band_low_hz": 0.75,
+    "band_high_hz": 3.0,
+    "hr_min_bpm": 40.0,
+    "hr_max_bpm": 180.0,
+    "quality_threshold_db": 2.0,
+    "min_patch_coverage": 0.5,
+    "min_valid_rois": 1,
+    "startup_discard_sec": 6.0,
+    "pred_time_shift_sec": -1.1,
+    "nearest_gt_max_gap_sec": 0.35,
+    "use_raw_hr": false,
+    "strict_gate": true,
+    "cache_dependent": false
+  },
+  "subjects": [
+    {
+      "subject": "subject1",
+      "frames": 1547,
+      "fps": 29.264106,
+      "total_windows": 41,
+      "windows_with_estimate": 0,
+      "aligned_gt_pairs": 0,
+      "alignment_ratio": null,
+      "coverage": 0.0,
+      "mae_bpm": null,
+      "rmse_bpm": null,
+      "mape_pct": null,
+      "pearson_r": null,
+      "notes": [
+        "no_estimates"
+      ]
+    },
+    {
+      "subject": "subject10",
+      "frames": 2024,
+      "fps": 29.875482,
+      "total_windows": 56,
+      "windows_with_estimate": 0,
+      "aligned_gt_pairs": 0,
+      "alignment_ratio": null,
+      "coverage": 0.0,
+      "mae_bpm": null,
+      "rmse_bpm": null,
+      "mape_pct": null,
+      "pearson_r": null,
+      "notes": [
+        "no_estimates"
+      ]
+    },
+    {
+      "subject": "subject11",
+      "frames": 2031,
+      "fps": 29.700708,
+      "total_windows": 57,
+      "windows_with_estimate": 0,
+      "aligned_gt_pairs": 0,
+      "alignment_ratio": null,
+      "coverage": 0.0,
+      "mae_bpm": null,
+      "rmse_bpm": null,
+      "mape_pct": null,
+      "pearson_r": null,
+      "notes": [
+        "no_estimates"
+      ]
+    },
+    {
+      "subject": "subject12",
+      "frames": 1989,
+      "fps": 29.029684,
+      "total_windows": 57,
+      "windows_with_estimate": 0,
+      "aligned_gt_pairs": 0,
+      "alignment_ratio": null,
+      "coverage": 0.0,
+      "mae_bpm": null,
+      "rmse_bpm": null,
+      "mape_pct": null,
+      "pearson_r": null,
+      "notes": [
+        "no_estimates"
+      ]
+    },
+    {
+      "subject": "subject13",
+      "frames": 2018,
+      "fps": 29.7903,
+      "total_windows": 56,
+      "windows_with_estimate": 0,
+      "aligned_gt_pairs": 0,
+      "alignment_ratio": null,
+      "coverage": 0.0,
+      "mae_bpm": null,
+      "rmse_bpm": null,
+      "mape_pct": null,
+      "pearson_r": null,
+      "notes": [
+        "no_estimates"
+      ]
+    },
+    {
+      "subject": "subject14",
+      "frames": 1993,
+      "fps": 29.371997,
+      "total_windows": 56,
+      "windows_with_estimate": 0,
+      "aligned_gt_pairs": 0,
+      "alignment_ratio": null,
+      "coverage": 0.0,
+      "mae_bpm": null,
+      "rmse_bpm": null,
+      "mape_pct": null,
+      "pearson_r": null,
+      "notes": [
+        "no_estimates"
+      ]
+    },
+    {
+      "subject": "subject15",
+      "frames": 2020,
+      "fps": 29.590537,
+      "total_windows": 57,
+      "windows_with_estimate": 0,
+      "aligned_gt_pairs": 0,
+      "alignment_ratio": null,
+      "coverage": 0.0,
+      "mae_bpm": null,
+      "rmse_bpm": null,
+      "mape_pct": null,
+      "pearson_r": null,
+      "notes": [
+        "no_estimates"
+      ]
+    },
+    {
+      "subject": "subject16",
+      "frames": 2050,
+      "fps": 29.931836,
+      "total_windows": 57,
+      "windows_with_estimate": 0,
+      "aligned_gt_pairs": 0,
+      "alignment_ratio": null,
+      "coverage": 0.0,
+      "mae_bpm": null,
+      "rmse_bpm": null,
+      "mape_pct": null,
+      "pearson_r": null,
+      "notes": [
+        "no_estimates"
+      ]
+    },
+    {
+      "subject": "subject17",
+      "frames": 2046,
+      "fps": 29.932847,
+      "total_windows": 57,
+      "windows_with_estimate": 0,
+      "aligned_gt_pairs": 0,
+      "alignment_ratio": null,
+      "coverage": 0.0,
+      "mae_bpm": null,
+      "rmse_bpm": null,
+      "mape_pct": null,
+      "pearson_r": null,
+      "notes": [
+        "no_estimates"
+      ]
+    },
+    {
+      "subject": "subject18",
+      "frames": 2034,
+      "fps": 29.747793,
+      "total_windows": 57,
+      "windows_with_estimate": 0,
+      "aligned_gt_pairs": 0,
+      "alignment_ratio": null,
+      "coverage": 0.0,
+      "mae_bpm": null,
+      "rmse_bpm": null,
+      "mape_pct": null,
+      "pearson_r": null,
+      "notes": [
+        "no_estimates"
+      ]
+    },
+    {
+      "subject": "subject20",
+      "frames": 2016,
+      "fps": 29.505479,
+      "total_windows": 57,
+      "windows_with_estimate": 0,
+      "aligned_gt_pairs": 0,
+      "alignment_ratio": null,
+      "coverage": 0.0,
+      "mae_bpm": null,
+      "rmse_bpm": null,
+      "mape_pct": null,
+      "pearson_r": null,
+      "notes": [
+        "no_estimates"
+      ]
+    },
+    {
+      "subject": "subject22",
+      "frames": 2032,
+      "fps": 29.750671,
+      "total_windows": 57,
+      "windows_with_estimate": 0,
+      "aligned_gt_pairs": 0,
+      "alignment_ratio": null,
+      "coverage": 0.0,
+      "mae_bpm": null,
+      "rmse_bpm": null,
+      "mape_pct": null,
+      "pearson_r": null,
+      "notes": [
+        "no_estimates"
+      ]
+    },
+    {
+      "subject": "subject23",
+      "frames": 1958,
+      "fps": 28.935568,
+      "total_windows": 56,
+      "windows_with_estimate": 0,
+      "aligned_gt_pairs": 0,
+      "alignment_ratio": null,
+      "coverage": 0.0,
+      "mae_bpm": null,
+      "rmse_bpm": null,
+      "mape_pct": null,
+      "pearson_r": null,
+      "notes": [
+        "no_estimates"
+      ]
+    },
+    {
+      "subject": "subject24",
+      "frames": 2009,
+      "fps": 29.368114,
+      "total_windows": 57,
+      "windows_with_estimate": 0,
+      "aligned_gt_pairs": 0,
+      "alignment_ratio": null,
+      "coverage": 0.0,
+      "mae_bpm": null,
+      "rmse_bpm": null,
+      "mape_pct": null,
+      "pearson_r": null,
+      "notes": [
+        "no_estimates"
+      ]
+    },
+    {
+      "subject": "subject25",
+      "frames": 1448,
+      "fps": 23.206781,
+      "total_windows": 51,
+      "windows_with_estimate": 0,
+      "aligned_gt_pairs": 0,
+      "alignment_ratio": null,
+      "coverage": 0.0,
+      "mae_bpm": null,
+      "rmse_bpm": null,
+      "mape_pct": null,
+      "pearson_r": null,
+      "notes": [
+        "no_estimates"
+      ]
+    },
+    {
+      "subject": "subject26",
+      "frames": 1485,
+      "fps": 23.34319,
+      "total_windows": 52,
+      "windows_with_estimate": 0,
+      "aligned_gt_pairs": 0,
+      "alignment_ratio": null,
+      "coverage": 0.0,
+      "mae_bpm": null,
+      "rmse_bpm": null,
+      "mape_pct": null,
+      "pearson_r": null,
+      "notes": [
+        "no_estimates"
+      ]
+    },
+    {
+      "subject": "subject27",
+      "frames": 1431,
+      "fps": 23.36482,
+      "total_windows": 50,
+      "windows_with_estimate": 0,
+      "aligned_gt_pairs": 0,
+      "alignment_ratio": null,
+      "coverage": 0.0,
+      "mae_bpm": null,
+      "rmse_bpm": null,
+      "mape_pct": null,
+      "pearson_r": null,
+      "notes": [
+        "no_estimates"
+      ]
+    },
+    {
+      "subject": "subject3",
+      "frames": 1801,
+      "fps": 29.548271,
+      "total_windows": 49,
+      "windows_with_estimate": 0,
+      "aligned_gt_pairs": 0,
+      "alignment_ratio": null,
+      "coverage": 0.0,
+      "mae_bpm": null,
+      "rmse_bpm": null,
+      "mape_pct": null,
+      "pearson_r": null,
+      "notes": [
+        "no_estimates"
+      ]
+    },
+    {
+      "subject": "subject30",
+      "frames": 2028,
+      "fps": 29.782047,
+      "total_windows": 57,
+      "windows_with_estimate": 0,
+      "aligned_gt_pairs": 0,
+      "alignment_ratio": null,
+      "coverage": 0.0,
+      "mae_bpm": null,
+      "rmse_bpm": null,
+      "mape_pct": null,
+      "pearson_r": null,
+      "notes": [
+        "no_estimates"
+      ]
+    },
+    {
+      "subject": "subject31",
+      "frames": 2027,
+      "fps": 29.61737,
+      "total_windows": 57,
+      "windows_with_estimate": 0,
+      "aligned_gt_pairs": 0,
+      "alignment_ratio": null,
+      "coverage": 0.0,
+      "mae_bpm": null,
+      "rmse_bpm": null,
+      "mape_pct": null,
+      "pearson_r": null,
+      "notes": [
+        "no_estimates"
+      ]
+    },
+    {
+      "subject": "subject32",
+      "frames": 2033,
+      "fps": 29.848606,
+      "total_windows": 57,
+      "windows_with_estimate": 0,
+      "aligned_gt_pairs": 0,
+      "alignment_ratio": null,
+      "coverage": 0.0,
+      "mae_bpm": null,
+      "rmse_bpm": null,
+      "mape_pct": null,
+      "pearson_r": null,
+      "notes": [
+        "no_estimates"
+      ]
+    },
+    {
+      "subject": "subject33",
+      "frames": 1999,
+      "fps": 29.214989,
+      "total_windows": 57,
+      "windows_with_estimate": 0,
+      "aligned_gt_pairs": 0,
+      "alignment_ratio": null,
+      "coverage": 0.0,
+      "mae_bpm": null,
+      "rmse_bpm": null,
+      "mape_pct": null,
+      "pearson_r": null,
+      "notes": [
+        "no_estimates"
+      ]
+    },
+    {
+      "subject": "subject34",
+      "frames": 2035,
+      "fps": 29.975691,
+      "total_windows": 56,
+      "windows_with_estimate": 0,
+      "aligned_gt_pairs": 0,
+      "alignment_ratio": null,
+      "coverage": 0.0,
+      "mae_bpm": null,
+      "rmse_bpm": null,
+      "mape_pct": null,
+      "pearson_r": null,
+      "notes": [
+        "no_estimates"
+      ]
+    },
+    {
+      "subject": "subject35",
+      "frames": 2051,
+      "fps": 29.906009,
+      "total_windows": 57,
+      "windows_with_estimate": 1,
+      "aligned_gt_pairs": 1,
+      "alignment_ratio": 1.0,
+      "coverage": 0.017543859649122806,
+      "mae_bpm": 4.622178569673082,
+      "rmse_bpm": 4.622178569673082,
+      "mape_pct": 4.865451125971665,
+      "pearson_r": null,
+      "notes": [
+        "pearson_undefined"
+      ]
+    },
+    {
+      "subject": "subject36",
+      "frames": 2052,
+      "fps": 29.906621,
+      "total_windows": 57,
+      "windows_with_estimate": 0,
+      "aligned_gt_pairs": 0,
+      "alignment_ratio": null,
+      "coverage": 0.0,
+      "mae_bpm": null,
+      "rmse_bpm": null,
+      "mape_pct": null,
+      "pearson_r": null,
+      "notes": [
+        "no_estimates"
+      ]
+    },
+    {
+      "subject": "subject37",
+      "frames": 2032,
+      "fps": 29.790706,
+      "total_windows": 57,
+      "windows_with_estimate": 0,
+      "aligned_gt_pairs": 0,
+      "alignment_ratio": null,
+      "coverage": 0.0,
+      "mae_bpm": null,
+      "rmse_bpm": null,
+      "mape_pct": null,
+      "pearson_r": null,
+      "notes": [
+        "no_estimates"
+      ]
+    },
+    {
+      "subject": "subject38",
+      "frames": 2050,
+      "fps": 29.91989,
+      "total_windows": 57,
+      "windows_with_estimate": 0,
+      "aligned_gt_pairs": 0,
+      "alignment_ratio": null,
+      "coverage": 0.0,
+      "mae_bpm": null,
+      "rmse_bpm": null,
+      "mape_pct": null,
+      "pearson_r": null,
+      "notes": [
+        "no_estimates"
+      ]
+    },
+    {
+      "subject": "subject39",
+      "frames": 2037,
+      "fps": 29.690991,
+      "total_windows": 57,
+      "windows_with_estimate": 0,
+      "aligned_gt_pairs": 0,
+      "alignment_ratio": null,
+      "coverage": 0.0,
+      "mae_bpm": null,
+      "rmse_bpm": null,
+      "mape_pct": null,
+      "pearson_r": null,
+      "notes": [
+        "no_estimates"
+      ]
+    },
+    {
+      "subject": "subject4",
+      "frames": 1368,
+      "fps": 29.609362,
+      "total_windows": 35,
+      "windows_with_estimate": 0,
+      "aligned_gt_pairs": 0,
+      "alignment_ratio": null,
+      "coverage": 0.0,
+      "mae_bpm": null,
+      "rmse_bpm": null,
+      "mape_pct": null,
+      "pearson_r": null,
+      "notes": [
+        "no_estimates"
+      ]
+    },
+    {
+      "subject": "subject40",
+      "frames": 2028,
+      "fps": 29.81839,
+      "total_windows": 56,
+      "windows_with_estimate": 0,
+      "aligned_gt_pairs": 0,
+      "alignment_ratio": null,
+      "coverage": 0.0,
+      "mae_bpm": null,
+      "rmse_bpm": null,
+      "mape_pct": null,
+      "pearson_r": null,
+      "notes": [
+        "no_estimates"
+      ]
+    },
+    {
+      "subject": "subject41",
+      "frames": 2037,
+      "fps": 29.755366,
+      "total_windows": 57,
+      "windows_with_estimate": 0,
+      "aligned_gt_pairs": 0,
+      "alignment_ratio": null,
+      "coverage": 0.0,
+      "mae_bpm": null,
+      "rmse_bpm": null,
+      "mape_pct": null,
+      "pearson_r": null,
+      "notes": [
+        "no_estimates"
+      ]
+    },
+    {
+      "subject": "subject42",
+      "frames": 2042,
+      "fps": 29.948009,
+      "total_windows": 57,
+      "windows_with_estimate": 0,
+      "aligned_gt_pairs": 0,
+      "alignment_ratio": null,
+      "coverage": 0.0,
+      "mae_bpm": null,
+      "rmse_bpm": null,
+      "mape_pct": null,
+      "pearson_r": null,
+      "notes": [
+        "no_estimates"
+      ]
+    },
+    {
+      "subject": "subject43",
+      "frames": 2009,
+      "fps": 29.342154,
+      "total_windows": 57,
+      "windows_with_estimate": 0,
+      "aligned_gt_pairs": 0,
+      "alignment_ratio": null,
+      "coverage": 0.0,
+      "mae_bpm": null,
+      "rmse_bpm": null,
+      "mape_pct": null,
+      "pearson_r": null,
+      "notes": [
+        "no_estimates"
+      ]
+    },
+    {
+      "subject": "subject44",
+      "frames": 2017,
+      "fps": 29.586137,
+      "total_windows": 57,
+      "windows_with_estimate": 0,
+      "aligned_gt_pairs": 0,
+      "alignment_ratio": null,
+      "coverage": 0.0,
+      "mae_bpm": null,
+      "rmse_bpm": null,
+      "mape_pct": null,
+      "pearson_r": null,
+      "notes": [
+        "no_estimates"
+      ]
+    },
+    {
+      "subject": "subject45",
+      "frames": 2032,
+      "fps": 29.950633,
+      "total_windows": 56,
+      "windows_with_estimate": 0,
+      "aligned_gt_pairs": 0,
+      "alignment_ratio": null,
+      "coverage": 0.0,
+      "mae_bpm": null,
+      "rmse_bpm": null,
+      "mape_pct": null,
+      "pearson_r": null,
+      "notes": [
+        "no_estimates"
+      ]
+    },
+    {
+      "subject": "subject46",
+      "frames": 1991,
+      "fps": 29.245634,
+      "total_windows": 57,
+      "windows_with_estimate": 0,
+      "aligned_gt_pairs": 0,
+      "alignment_ratio": null,
+      "coverage": 0.0,
+      "mae_bpm": null,
+      "rmse_bpm": null,
+      "mape_pct": null,
+      "pearson_r": null,
+      "notes": [
+        "no_estimates"
+      ]
+    },
+    {
+      "subject": "subject47",
+      "frames": 2023,
+      "fps": 29.789803,
+      "total_windows": 56,
+      "windows_with_estimate": 0,
+      "aligned_gt_pairs": 0,
+      "alignment_ratio": null,
+      "coverage": 0.0,
+      "mae_bpm": null,
+      "rmse_bpm": null,
+      "mape_pct": null,
+      "pearson_r": null,
+      "notes": [
+        "no_estimates"
+      ]
+    },
+    {
+      "subject": "subject48",
+      "frames": 1956,
+      "fps": 28.768204,
+      "total_windows": 56,
+      "windows_with_estimate": 0,
+      "aligned_gt_pairs": 0,
+      "alignment_ratio": null,
+      "coverage": 0.0,
+      "mae_bpm": null,
+      "rmse_bpm": null,
+      "mape_pct": null,
+      "pearson_r": null,
+      "notes": [
+        "no_estimates"
+      ]
+    },
+    {
+      "subject": "subject49",
+      "frames": 2034,
+      "fps": 29.778838,
+      "total_windows": 57,
+      "windows_with_estimate": 0,
+      "aligned_gt_pairs": 0,
+      "alignment_ratio": null,
+      "coverage": 0.0,
+      "mae_bpm": null,
+      "rmse_bpm": null,
+      "mape_pct": null,
+      "pearson_r": null,
+      "notes": [
+        "no_estimates"
+      ]
+    },
+    {
+      "subject": "subject5",
+      "frames": 1550,
+      "fps": 29.661806,
+      "total_windows": 41,
+      "windows_with_estimate": 0,
+      "aligned_gt_pairs": 0,
+      "alignment_ratio": null,
+      "coverage": 0.0,
+      "mae_bpm": null,
+      "rmse_bpm": null,
+      "mape_pct": null,
+      "pearson_r": null,
+      "notes": [
+        "no_estimates"
+      ]
+    },
+    {
+      "subject": "subject8",
+      "frames": 2022,
+      "fps": 29.888441,
+      "total_windows": 56,
+      "windows_with_estimate": 0,
+      "aligned_gt_pairs": 0,
+      "alignment_ratio": null,
+      "coverage": 0.0,
+      "mae_bpm": null,
+      "rmse_bpm": null,
+      "mape_pct": null,
+      "pearson_r": null,
+      "notes": [
+        "no_estimates"
+      ]
+    },
+    {
+      "subject": "subject9",
+      "frames": 2016,
+      "fps": 29.539667,
+      "total_windows": 57,
+      "windows_with_estimate": 0,
+      "aligned_gt_pairs": 0,
+      "alignment_ratio": null,
+      "coverage": 0.0,
+      "mae_bpm": null,
+      "rmse_bpm": null,
+      "mape_pct": null,
+      "pearson_r": null,
+      "notes": [
+        "no_estimates"
+      ]
+    }
+  ],
+  "aggregate": {
+    "mae": 4.622178569673082,
+    "rmse": 4.622178569673082,
+    "windows": 1,
+    "aligned": 1,
+    "alignment_ratio": 1.0,
+    "coverage": 0.0004177109440267335,
+    "subject_count": 42,
+    "completed_count": 1
+  },
+  "subject_count": 42,
+  "mean_subject_mae_bpm": 4.622178569673082,
+  "mean_subject_rmse_bpm": 4.622178569673082,
+  "mean_subject_mape_pct": 4.865451125971665,
+  "mean_pearson_r": null,
+  "weighted_pearson_r": null,
+  "windows_with_estimate": 1,
+  "aligned_gt_pairs": 1,
+  "alignment_ratio": 1.0,
+  "macro_mean_coverage": 0.0004177109440267335,
+  "total_windows": 2304
+}

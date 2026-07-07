@@ -1,0 +1,350 @@
+{
+  "run_count": 42,
+  "success_count": 42,
+  "failure_count": 0,
+  "all_runs_completed_without_runtime_failure": true,
+  "effective_fps_proxy_mean": 29.089751164101525,
+  "effective_fps_proxy_p95": 29.85926561622037,
+  "queue_backlog_mean": 0.04608772969768821,
+  "queue_backlog_p95": 0.0,
+  "queue_backlog_max": 8.0,
+  "negative_slope_ratio": 1.0,
+  "subjects": {
+    "subject1": {
+      "success": true,
+      "capture_processed": 1541.0,
+      "video_duration_sec": 52.863395177696525,
+      "effective_fps_proxy": 29.150605912087915,
+      "backlog_slope": -0.05361636940584302,
+      "snapshots": 38
+    },
+    "subject3": {
+      "success": true,
+      "capture_processed": 1795.0,
+      "video_duration_sec": 60.951112841763226,
+      "effective_fps_proxy": 29.44983145197113,
+      "backlog_slope": -0.1005580479264689,
+      "snapshots": 38
+    },
+    "subject4": {
+      "success": true,
+      "capture_processed": 1362.0,
+      "video_duration_sec": 46.20160339827653,
+      "effective_fps_proxy": 29.479496377192984,
+      "backlog_slope": -0.04978662873399715,
+      "snapshots": 38
+    },
+    "subject5": {
+      "success": true,
+      "capture_processed": 1544.0,
+      "video_duration_sec": 52.255752734678396,
+      "effective_fps_proxy": 29.54698610580645,
+      "backlog_slope": -0.04978662873399715,
+      "snapshots": 38
+    },
+    "subject8": {
+      "success": true,
+      "capture_processed": 2016.0,
+      "video_duration_sec": 67.65157138841735,
+      "effective_fps_proxy": 29.799751264094954,
+      "backlog_slope": -0.09672830725462304,
+      "snapshots": 38
+    },
+    "subject9": {
+      "success": true,
+      "capture_processed": 2010.0,
+      "video_duration_sec": 68.24721483827153,
+      "effective_fps_proxy": 29.451751324404764,
+      "backlog_slope": -0.09289856658277705,
+      "snapshots": 38
+    },
+    "subject10": {
+      "success": true,
+      "capture_processed": 2018.0,
+      "video_duration_sec": 67.74786093827707,
+      "effective_fps_proxy": 29.786918318181822,
+      "backlog_slope": -0.05361636940584302,
+      "snapshots": 38
+    },
+    "subject11": {
+      "success": true,
+      "capture_processed": 2025.0,
+      "video_duration_sec": 68.3822082625101,
+      "effective_fps_proxy": 29.6129658788774,
+      "backlog_slope": -0.05361636940584302,
+      "snapshots": 38
+    },
+    "subject12": {
+      "success": true,
+      "capture_processed": 1983.0,
+      "video_duration_sec": 68.5160747874486,
+      "effective_fps_proxy": 28.942113309200604,
+      "backlog_slope": -0.04978662873399715,
+      "snapshots": 38
+    },
+    "subject13": {
+      "success": true,
+      "capture_processed": 2012.0,
+      "video_duration_sec": 67.74017045816927,
+      "effective_fps_proxy": 29.701726263627354,
+      "backlog_slope": -0.05361636940584302,
+      "snapshots": 38
+    },
+    "subject14": {
+      "success": true,
+      "capture_processed": 1987.0,
+      "video_duration_sec": 67.85374518457155,
+      "effective_fps_proxy": 29.28357151981937,
+      "backlog_slope": -0.05361636940584302,
+      "snapshots": 38
+    },
+    "subject15": {
+      "success": true,
+      "capture_processed": 2014.0,
+      "video_duration_sec": 68.2650673085115,
+      "effective_fps_proxy": 29.502644315841582,
+      "backlog_slope": -0.05361636940584302,
+      "snapshots": 38
+    },
+    "subject16": {
+      "success": true,
+      "capture_processed": 2044.0,
+      "video_duration_sec": 68.48894935813493,
+      "effective_fps_proxy": 29.844230626341464,
+      "backlog_slope": -0.05361636940584302,
+      "snapshots": 38
+    },
+    "subject17": {
+      "success": true,
+      "capture_processed": 2040.0,
+      "video_duration_sec": 68.35300364178524,
+      "effective_fps_proxy": 29.84506739002932,
+      "backlog_slope": -0.09672830725462304,
+      "snapshots": 38
+    },
+    "subject18": {
+      "success": true,
+      "capture_processed": 2028.0,
+      "video_duration_sec": 68.37482027658321,
+      "effective_fps_proxy": 29.66004139823009,
+      "backlog_slope": -0.10033920560236352,
+      "snapshots": 38
+    },
+    "subject20": {
+      "success": true,
+      "capture_processed": 2010.0,
+      "video_duration_sec": 68.32629288953417,
+      "effective_fps_proxy": 29.417665074404763,
+      "backlog_slope": -0.08228471386366125,
+      "snapshots": 38
+    },
+    "subject22": {
+      "success": true,
+      "capture_processed": 2026.0,
+      "video_duration_sec": 68.30098050561615,
+      "effective_fps_proxy": 29.662824530511813,
+      "backlog_slope": -0.08972535288324758,
+      "snapshots": 38
+    },
+    "subject23": {
+      "success": true,
+      "capture_processed": 1952.0,
+      "video_duration_sec": 67.66758475244032,
+      "effective_fps_proxy": 28.846899252298265,
+      "backlog_slope": -0.05361636940584302,
+      "snapshots": 38
+    },
+    "subject24": {
+      "success": true,
+      "capture_processed": 2003.0,
+      "video_duration_sec": 68.40752525000414,
+      "effective_fps_proxy": 29.280404351418614,
+      "backlog_slope": -0.0752817594922858,
+      "snapshots": 38
+    },
+    "subject25": {
+      "success": true,
+      "capture_processed": 1442.0,
+      "video_duration_sec": 62.395555850680026,
+      "effective_fps_proxy": 23.110620305248617,
+      "backlog_slope": -0.05361636940584302,
+      "snapshots": 38
+    },
+    "subject26": {
+      "success": true,
+      "capture_processed": 1479.0,
+      "video_duration_sec": 63.61598393364403,
+      "effective_fps_proxy": 23.24887408080808,
+      "backlog_slope": -0.04978662873399715,
+      "snapshots": 38
+    },
+    "subject27": {
+      "success": true,
+      "capture_processed": 1425.0,
+      "video_duration_sec": 61.24592442826437,
+      "effective_fps_proxy": 23.26685429769392,
+      "backlog_slope": -0.05361636940584302,
+      "snapshots": 38
+    },
+    "subject30": {
+      "success": true,
+      "capture_processed": 2022.0,
+      "video_duration_sec": 68.09471491331674,
+      "effective_fps_proxy": 29.69393443491124,
+      "backlog_slope": -0.10033920560236352,
+      "snapshots": 38
+    },
+    "subject31": {
+      "success": true,
+      "capture_processed": 2021.0,
+      "video_duration_sec": 68.43956772664149,
+      "effective_fps_proxy": 29.529701415885548,
+      "backlog_slope": -0.09289856658277705,
+      "snapshots": 38
+    },
+    "subject32": {
+      "success": true,
+      "capture_processed": 2027.0,
+      "video_duration_sec": 68.11038344638273,
+      "effective_fps_proxy": 29.76051370486965,
+      "backlog_slope": -0.0926797242586716,
+      "snapshots": 38
+    },
+    "subject33": {
+      "success": true,
+      "capture_processed": 1993.0,
+      "video_duration_sec": 68.42378068326502,
+      "effective_fps_proxy": 29.127300188594294,
+      "backlog_slope": -0.09672830725462304,
+      "snapshots": 38
+    },
+    "subject34": {
+      "success": true,
+      "capture_processed": 2029.0,
+      "video_duration_sec": 67.88834325787519,
+      "effective_fps_proxy": 29.887310584275184,
+      "backlog_slope": -0.1041689462742094,
+      "snapshots": 38
+    },
+    "subject35": {
+      "success": true,
+      "capture_processed": 2045.0,
+      "video_duration_sec": 68.58153490156442,
+      "effective_fps_proxy": 29.818521894197954,
+      "backlog_slope": -0.09672830725462304,
+      "snapshots": 38
+    },
+    "subject36": {
+      "success": true,
+      "capture_processed": 2046.0,
+      "video_duration_sec": 68.61356888161988,
+      "effective_fps_proxy": 29.819174739766087,
+      "backlog_slope": -0.07867381551592077,
+      "snapshots": 38
+    },
+    "subject37": {
+      "success": true,
+      "capture_processed": 2026.0,
+      "video_duration_sec": 68.2091924911078,
+      "effective_fps_proxy": 29.70274131692913,
+      "backlog_slope": -0.09672830725462304,
+      "snapshots": 38
+    },
+    "subject38": {
+      "success": true,
+      "capture_processed": 2044.0,
+      "video_duration_sec": 68.51629467889087,
+      "effective_fps_proxy": 29.8323195902439,
+      "backlog_slope": -0.10033920560236352,
+      "snapshots": 38
+    },
+    "subject39": {
+      "success": true,
+      "capture_processed": 2031.0,
+      "video_duration_sec": 68.60666927553883,
+      "effective_fps_proxy": 29.6035359455081,
+      "backlog_slope": -0.1005580479264689,
+      "snapshots": 38
+    },
+    "subject40": {
+      "success": true,
+      "capture_processed": 2022.0,
+      "video_duration_sec": 68.01172028402607,
+      "effective_fps_proxy": 29.7301699112426,
+      "backlog_slope": -0.09672830725462304,
+      "snapshots": 38
+    },
+    "subject41": {
+      "success": true,
+      "capture_processed": 2031.0,
+      "video_duration_sec": 68.45824043972439,
+      "effective_fps_proxy": 29.66772132842415,
+      "backlog_slope": -0.1041689462742094,
+      "snapshots": 38
+    },
+    "subject42": {
+      "success": true,
+      "capture_processed": 2036.0,
+      "video_duration_sec": 68.18483325552627,
+      "effective_fps_proxy": 29.860012891283056,
+      "backlog_slope": -0.14443593390961806,
+      "snapshots": 38
+    },
+    "subject43": {
+      "success": true,
+      "capture_processed": 2003.0,
+      "video_duration_sec": 68.46804771047142,
+      "effective_fps_proxy": 29.25452188252862,
+      "backlog_slope": -0.06444906444906447,
+      "snapshots": 38
+    },
+    "subject44": {
+      "success": true,
+      "capture_processed": 2011.0,
+      "video_duration_sec": 68.17382073232474,
+      "effective_fps_proxy": 29.498126676747642,
+      "backlog_slope": -0.08950651055914216,
+      "snapshots": 38
+    },
+    "subject45": {
+      "success": true,
+      "capture_processed": 2026.0,
+      "video_duration_sec": 67.84497676559958,
+      "effective_fps_proxy": 29.86219609153543,
+      "backlog_slope": -0.04978662873399715,
+      "snapshots": 38
+    },
+    "subject46": {
+      "success": true,
+      "capture_processed": 1985.0,
+      "video_duration_sec": 68.0785378084127,
+      "effective_fps_proxy": 29.157500497237567,
+      "backlog_slope": -0.11051537367326833,
+      "snapshots": 38
+    },
+    "subject47": {
+      "success": true,
+      "capture_processed": 2017.0,
+      "video_duration_sec": 67.90914327295148,
+      "effective_fps_proxy": 29.701449654473556,
+      "backlog_slope": -0.09672830725462304,
+      "snapshots": 38
+    },
+    "subject48": {
+      "success": true,
+      "capture_processed": 1950.0,
+      "video_duration_sec": 67.99173142682108,
+      "effective_fps_proxy": 28.679957975460127,
+      "backlog_slope": -0.19225298172666594,
+      "snapshots": 38
+    },
+    "subject49": {
+      "success": true,
+      "capture_processed": 2028.0,
+      "video_duration_sec": 68.30353823745574,
+      "effective_fps_proxy": 29.690994820058997,
+      "backlog_slope": -0.10033920560236352,
+      "snapshots": 38
+    }
+  }
+}

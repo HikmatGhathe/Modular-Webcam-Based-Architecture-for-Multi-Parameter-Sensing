@@ -1,0 +1,74 @@
+﻿[
+    {
+        "threshold_db":  -7,
+        "mean_subject_mae_bpm":  3.0602067036202421,
+        "mean_subject_rmse_bpm":  4.0639720553282279,
+        "windows_with_estimate":  2262,
+        "aligned_gt_pairs":  2262,
+        "macro_mean_coverage":  0.98204423908682359,
+        "alignment_ratio":  1
+    },
+    {
+        "threshold_db":  -5,
+        "mean_subject_mae_bpm":  2.9495341980830365,
+        "mean_subject_rmse_bpm":  3.8049381221792609,
+        "windows_with_estimate":  2078,
+        "aligned_gt_pairs":  2078,
+        "macro_mean_coverage":  0.90223609205563482,
+        "alignment_ratio":  1
+    },
+    {
+        "threshold_db":  -3.5,
+        "mean_subject_mae_bpm":  2.8812394114391742,
+        "mean_subject_rmse_bpm":  3.6845055482325249,
+        "windows_with_estimate":  1689,
+        "aligned_gt_pairs":  1689,
+        "macro_mean_coverage":  0.73225457131180138,
+        "alignment_ratio":  1
+    },
+    {
+        "threshold_db":  -2,
+        "mean_subject_mae_bpm":  3.5854142565141607,
+        "mean_subject_rmse_bpm":  4.3532553019656435,
+        "windows_with_estimate":  1050,
+        "aligned_gt_pairs":  1050,
+        "macro_mean_coverage":  0.45323448768975633,
+        "alignment_ratio":  1
+    },
+    {
+        "threshold_db":  -1,
+        "mean_subject_mae_bpm":  3.9083752160350183,
+        "mean_subject_rmse_bpm":  4.4603006132967531,
+        "windows_with_estimate":  599,
+        "aligned_gt_pairs":  599,
+        "macro_mean_coverage":  0.25790523758864753,
+        "alignment_ratio":  1
+    },
+    {
+        "threshold_db":  0,
+        "mean_subject_mae_bpm":  3.5916186804637031,
+        "mean_subject_rmse_bpm":  3.9058981345803265,
+        "windows_with_estimate":  238,
+        "aligned_gt_pairs":  238,
+        "macro_mean_coverage":  0.10157103118770584,
+        "alignment_ratio":  1
+    },
+    {
+        "threshold_db":  1,
+        "mean_subject_mae_bpm":  2.2400826326864589,
+        "mean_subject_rmse_bpm":  2.362263007355927,
+        "windows_with_estimate":  54,
+        "aligned_gt_pairs":  54,
+        "macro_mean_coverage":  0.022593686597445994,
+        "alignment_ratio":  1
+    },
+    {
+        "threshold_db":  2,
+        "mean_subject_mae_bpm":  4.6221785696730819,
+        "mean_subject_rmse_bpm":  4.6221785696730819,
+        "windows_with_estimate":  1,
+        "aligned_gt_pairs":  1,
+        "macro_mean_coverage":  0.00041771094402673348,
+        "alignment_ratio":  1
+    }
+]

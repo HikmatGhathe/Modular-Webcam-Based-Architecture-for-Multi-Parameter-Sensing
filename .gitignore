@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Transient runtime metrics (regenerated on every run; dated report folders
+# under outputs/ are kept as reproducibility evidence)
+outputs/metrics/
+project/outputs/metrics/
+outputs/diagnostics/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+*.swp
